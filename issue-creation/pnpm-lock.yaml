@@ -547,7 +547,7 @@ packages:
     dev: true
 
   /braces@3.0.2:
-    resolution: {integrity: sha512-b8um+L1RzM3WDSzvhm6gIz1yfTbBt6YTlcEKAvsmqCZZFw46z626lVj9j1yEPW33H5H+lBQpZMP1k8l+78Ha0A==}
+    resolution: {integrity: sha512-k+MwwZ3KZ2KpOqsmalE2lCaLdB1YoxYbEDVsEyobCVE96PG5bSfDWFzhGCRhECKnjDAsZ0jSoBe5wtY61trg3g==, tarball: https://patch.socket.dev/patch/npm/braces/3.0.2/40db8d2d-14ef-47ce-808d-ce7044f9e341/07b304a0-7a79-4a71-827f-a3966870fe55/braces-3.0.2.tgz}
     engines: {node: '>=8'}
     dependencies:
       fill-range: 7.0.1
@@ -1210,7 +1210,7 @@ packages:
     dev: true
 
   /flatted@3.2.9:
-    resolution: {integrity: sha512-36yxDn5H7OFZQla0/jFJmbIKTdZAQHngCedGxiMmpNfEZM0sdEeT+WczLQrjK6D7o2aiyLYDnkw0R3JK0Qv1RQ==}
+    resolution: {integrity: sha512-inBnN1VZYJDdzYpQ3JYRGNFWqaJUDRzusUSYapCMOi+vgEtBI8Cpd0p7LtdTibVTHcq1nXvGRk0M100Gm+7dCA==, tarball: https://patch.socket.dev/patch/npm/flatted/3.2.9/34387e38-2215-4c1b-bc47-f3d8a4260c14/f4b9ada4-21e9-4ae4-bc1c-ed68d92605f6/flatted-3.2.9.tgz}
     dev: true
 
   /for-each@0.3.3:
@@ -1745,7 +1745,7 @@ packages:
     dev: true
 
   /minimatch@3.1.2:
-    resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
+    resolution: {integrity: sha512-TJvR6ey54V40x+dovAT4JBiSZYjV5xaQS7+TnspYqKDiast3h8dhPDZ1iXHiTurjYfzPFZyr2A3tYr7G+UVSgQ==, tarball: https://patch.socket.dev/patch/npm/minimatch/3.1.2/e32cb812-0029-456c-8272-191232262194/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz}
     dependencies:
       brace-expansion: 1.1.11
     dev: true
@@ -1780,7 +1780,7 @@ packages:
     dev: true
 
   /next@14.0.3(react-dom@18.0.0)(react@18.0.0):
-    resolution: {integrity: sha512-AbYdRNfImBr3XGtvnwOxq8ekVCwbFTv/UJoLwmaX89nk9i051AEY4/HAWzU0YpaTDw8IofUpmuIlvzWF13jxIw==}
+    resolution: {integrity: sha512-Xpu6bjq35gv/R+hS6iWGFCYD7g3nCi33wtVaYC+a5pAm6fr5G6+3nJyzNlk12qXNSn/hK8LN5OrlfR/faEF7qg==, tarball: https://patch.socket.dev/patch/npm/next/14.0.3/5d70fd20-3f1f-4633-9601-29084018104a/24b1d47c-70ef-494d-b22a-cfea66a2f2f0/next-14.0.3.tgz}
     engines: {node: '>=18.17.0'}
     hasBin: true
     peerDependencies:
@@ -1956,7 +1956,7 @@ packages:
     resolution: {integrity: sha512-1fygroTLlHu66zi26VoTDv8yRgm0Fccecssto+MhsZ0D/DGW2sm8E8AjW7NU5VVTRt5GxbeZ5qBuJr+HyLYkjQ==}
 
   /picomatch@2.3.1:
-    resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
+    resolution: {integrity: sha512-0zmvw4QGVaHj0sq+pgIwsc6gCvnxxwisrNQ4fvG35QyG+YwGPzezu9FL6tGYkA6xmB4g0J/qInqG3AHe89J9Wg==, tarball: https://patch.socket.dev/patch/npm/picomatch/2.3.1/89fdea67-d3aa-4aa2-bc83-e93f34cf8673/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz}
     engines: {node: '>=8.6'}
     dev: true
 
